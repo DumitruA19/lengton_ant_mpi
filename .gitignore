@@ -1,0 +1,19 @@
+# executabile C/MPI
+langton_seq
+langton_mpi
+*.o
+
+# rezultate generate
+results/
+*.ppm
+*.webm
+
+# Node / React
+node_modules/
+dist/
+.env
+.env.local
+
+# sistem
+.DS_Store
+.vscode/
